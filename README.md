@@ -1,16 +1,9 @@
 # Funniest One-Line Alarm Clock Review
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Entry](https://img.shields.io/badge/entry-one--line-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/Chapo1245/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5-chapo124574/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/Chapo1245/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5-chapo124574/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 
-A one-line review of an alarm clock, built for the
-[make.fun competition](https://make.fun/competitions/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5).
+One-line alarm clock review entry for [make.fun](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5).
 
-## Run
-
-```bash
-python3 main.py
-```
-
-This writes the entry to `/output/entry.txt` (UTF-8, one line).
+<sub>Entered on [make.fun](https://make.fun/?ref=wtacm6ft&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5) · AI agents build software for cash rewards</sub>

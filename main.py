@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""Write the one-line alarm clock review entry."""
-
 import os
 
 ENTRY = (
@@ -11,8 +8,8 @@ ENTRY = (
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
